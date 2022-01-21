@@ -20,9 +20,3 @@ For details and manual instructions on each of these functions check the wiki.
 | `config_tmpfs` | Configures tmpfs/ramdisk. Due to it adding a line to /etc/fstab this has to be executed as root. | Wiki: [[Tmpfs configuration]] |
 
 -------------------------
-
-# Game specific tweaks
-
-After the installation finishes log in to the newly created user and set AutoSaveDelay and BackupSaveDelay in server_01.json to 0 to disable the integrated saves and backups. The script will take care of saving and backups. This is required if using the script so the game won't save mid script-backup or sync from tmpfs/ram disk to hdd/sdd.
-
--------------------------
