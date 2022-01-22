@@ -16,7 +16,7 @@ hlnsrv-script config_steam
 
 # Manual
 
-Run SteamCMD at least once with the hlnsrv user. However you do have the option to leave this and update your server manually.
+Run SteamCMD at least once with the hlnsrv user.
 
 ```
 steamcmd +login anonymous +quit
