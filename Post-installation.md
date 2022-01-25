@@ -20,3 +20,17 @@ For details and manual instructions on each of these functions check the wiki.
 | `config_tmpfs` | Configures tmpfs/ramdisk. Due to it adding a line to /etc/fstab this has to be executed as root. | Wiki: [[Tmpfs configuration]] |
 
 -------------------------
+
+# Game specific tweaks
+
+Rename GameServer_example.ini to GameServer.ini and edit the file with a text editor. Change your settings the way you like them. See example below.
+
+```
+server_name=My Private Server
+server_password=12345678
+game_client_port=5969
+status_port=5970
+max_players=20
+```
+
+-------------------------

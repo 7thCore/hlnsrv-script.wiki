@@ -16,7 +16,7 @@ hlnsrv-script config_steam
 
 # Manual
 
-Run SteamCMD at least once with the hlnsrv user.
+Run SteamCMD at least once with the hlnsrv user. If you have two factor authentication on Steam, it has to be set to email. The mobile app will not work with this script, however you do have te option to leave this and update your server manually.
 
 ```
 steamcmd +login anonymous +quit

@@ -28,4 +28,6 @@
 
 [[Changelog]]
 
+[[License]]
+
 [[Nspawn]]
