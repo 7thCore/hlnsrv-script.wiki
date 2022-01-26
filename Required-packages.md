@@ -6,26 +6,38 @@ Install these packages if you're doing a manual instalaltion. Instructions are d
 
 -------------------------
 
-- xvfb
+- bash
 
-- rsync
+- coreutils
 
-- tmux
+- grep
 
-- wine
+- sed
 
-- winetricks
-
-- steamcmd
+- awk
 
 - curl
 
+- rsync
+
 - wget
+
+- findutils
+
+- tmux
+
+- zip
+
+- unzip
+
+- p7zip
+
+- postfix
 
 - cabextract
 
-- postfix (optional for email notifications. When asked for configuration type you can select no configuration)
+- xvfb
 
-- zip (optional but required if using the email feature)
+- wine
 
 -------------------------

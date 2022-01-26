@@ -5,11 +5,10 @@ Log in to your server with ssh and execute:
 git clone https://github.com/7thCore/hlnsrv-script
 ```
 
-Copy the two hlnsrv scripts to /usr/bin
+Copy the hlnsrv script to /usr/bin
 
 ```
 cp ./hlnsrv-script.bash /usr/bin/hlnsrv-script
-cp ./hlnsrv-commands.bash /usr/bin/hlnsrv-commands
 ```
 
 # User and folder structure creation

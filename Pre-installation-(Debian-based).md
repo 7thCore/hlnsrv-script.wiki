@@ -67,7 +67,7 @@ sudo chmod +x /usr/local/bin/winetricks
 # Install packages for manual installation
 
 ```
-sudo apt-get install bash coreutils sudo grep sed gawk curl rsync findutils cabextract unzip p7zip wget tmux postfix zip jq libpam-systemd xvfb steamcmd winehq-staging
+sudo apt-get install bash coreutils sudo libpam-systemd grep sed gawk curl rsync wget findutils tmux zip unzip p7zip postfix cabextract xvfb steamcmd winehq-staging
 ```
 
 -------------------------
