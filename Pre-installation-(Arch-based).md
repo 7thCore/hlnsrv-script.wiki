@@ -26,7 +26,7 @@ SteamCMD is a dependancy of my packages, so if you want to install with the pack
 # Install packages for manual installation
 
 ```
-sudo pacman -Sy bash coreutils sudo grep sed awk curl rsync wget findutils tmux zip unzip p7zip postfix cabextract xorg-server-xvfb wine wine-mono wine_gecko winetricks lcms2 mpg123 giflib gnutls gst-plugins-base gst-plugins-good libpng libpulse libxml2 lib32-libpulse lib32-libxml2 lib32-mpg123 lib32-lcms2 lib32-giflib lib32-libpng lib32-gnutls lib32-gst-plugins-base lib32-gst-plugins-good
+sudo pacman -Sy bash coreutils sudo grep sed awk curl rsync wget findutils tmux zip unzip p7zip postfix s-nail cabextract xorg-server-xvfb wine wine-mono wine_gecko winetricks lcms2 mpg123 giflib gnutls gst-plugins-base gst-plugins-good libpng libpulse libxml2 lib32-libpulse lib32-libxml2 lib32-mpg123 lib32-lcms2 lib32-giflib lib32-libpng lib32-gnutls lib32-gst-plugins-base lib32-gst-plugins-good
 ```
 
 -------------------------

@@ -27,6 +27,14 @@ discord_update=1
 discord_start=1
 discord_stop=1
 discord_crash=1
+discord_tmpfs_space=1
+discord_color_prestart=16776960
+discord_color_poststart=65280
+discord_color_prestop=16776960
+discord_color_poststop=65280
+discord_color_update=47083
+discord_color_crash=16711680
+discord_color_tmpfs_space=16711680
 ```
 
 Then add your discord webhooks to the following file (each webhook has to be in it's own line):

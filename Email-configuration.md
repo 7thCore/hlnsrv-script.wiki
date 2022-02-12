@@ -65,6 +65,7 @@ email_update=1
 email_start=1
 email_stop=1
 email_crash=1
+email_tmpfs_space=1
 ```
 
 -------------------------

@@ -12,6 +12,8 @@
 
 - run from ramdisk
 
+- notifications and automatic shutdown if ramdisk close to full
+
 - sync from ramdisk to hdd/ssd
 
 - start on os boot
