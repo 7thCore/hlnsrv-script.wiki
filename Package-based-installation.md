@@ -1,14 +1,6 @@
-# Install the package from the repository
+# Install the package
 
-A repository is available for Arch and Debian based distributions. If you wish to recieve script updates along with your system updates you can add the repository to your package manager.
-
-Instructions are available [here.](https://github.com/7thCore/pkg-repo)
-
--------------------------
-
-# Install the package manually
-
-Download the package from the repository and install it:
+Download the package and install it.
 
 Arch users will have to install steamcmd from the aur before attempting to install the package.
 
