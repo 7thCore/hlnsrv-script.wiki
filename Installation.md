@@ -29,7 +29,7 @@ Then create a new file at `/etc/pacman.d/seventhcore-scripts-repo` and add the f
 ```
 [seventhcore-scripts-repo]
 SigLevel = Optional TrustAll
-Server = https://gitlab.7thcore.eu/7thCore/pkg-repo/-/raw/pkg-arch
+Server = https://raw.githubusercontent.com/7thCore/pkg-repo/pkg-arch
 ```
 
 Arch users have to install steamcmd from the aur before attempting to install the package.
@@ -41,7 +41,7 @@ You can now install the script by running `pacman -Sy hlnsrv-script`
 Then create a new file at `/etc/apt/sources.list.d/seventhcore-scripts-repo.list` and add the following content:
 
 ```
-deb https://gitlab.7thcore.eu/7thCore/pkg-repo/-/raw/pkg-debian stable main
+deb https://raw.githubusercontent.com/7thCore/pkg-repo/pkg-debian stable main
 ```
 
 You can now install the script by running `apt update` and after that `apt install hlnsrv-script`
