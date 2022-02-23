@@ -22,9 +22,7 @@ This script creates a new non-sudo enabled user. It installs systemd services fo
 
 [[Pre-installation (Debian based)]]
 
-[[Package based installation]]
-
-[[Manual installation]]
+[[Installation]]
 
 [[Post-installation]]
 

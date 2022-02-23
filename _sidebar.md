@@ -10,9 +10,7 @@
 
 [[Pre-installation (Debian based)]]
 
-[[Package based installation]]
-
-[[Manual installation]]
+[[Installation]]
 
 [[Post-installation]]
 
