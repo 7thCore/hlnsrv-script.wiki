@@ -38,10 +38,16 @@ You can now install the script by running `pacman -Sy hlnsrv-script`
 
 **Debian based distro**
 
-Then create a new file at `/etc/apt/sources.list.d/seventhcore-scripts-repo.list` and add the following content:
+First you need to download and add the repository public key to your keyring. Now because apt-key is deprecated we will be using a diffrent command to get the key:
 
 ```
-deb https://raw.githubusercontent.com/7thCore/pkg-repo/pkg-debian stable main
+wget --quiet -O - https://raw.githubusercontent.com/7thCore/pkg-repo/pkg-debian/seventhcore-scripts-repo.key | gpg --dearmor | sudo tee "/usr/share/keyrings/seventhcore-scripts-repo.gpg" >/dev/null
+```
+
+Now create a new file at `/etc/apt/sources.list.d/seventhcore-scripts-repo.list` and add the following content:
+
+```
+deb [signed-by=/usr/share/keyrings/seventhcore-scripts-repo.gpg] https://raw.githubusercontent.com/7thCore/pkg-repo/pkg-debian stable main
 ```
 
 You can now install the script by running `apt update` and after that `apt install hlnsrv-script`
