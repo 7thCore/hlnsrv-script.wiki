@@ -1,5 +1,11 @@
 # Update 2022-11-14
 
+- Wiki update
+
+-------------------------
+
+# Update 2022-11-14
+
 - Updated Debian package
 
 -------------------------

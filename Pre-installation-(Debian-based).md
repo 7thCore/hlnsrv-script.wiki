@@ -14,28 +14,21 @@ Enable 32 bit packages (if you haven't already):
 sudo dpkg --add-architecture i386
 ```
 
-Download and install the repository key:
+Download and add the repository public key to your keyring. Now because apt-key is deprecated we will be using a diffrent command to get the key:
 
 ```
-wget -nc https://dl.winehq.org/wine-builds/winehq.key
-sudo apt-key add winehq.key
+wget --quiet -O - https://dl.winehq.org/wine-builds/winehq.key | gpg --dearmor | sudo tee "/usr/share/keyrings/winehq.gpg" >/dev/null
 ```
 
-Create and open the following file with an editor: 
+Now create a new file at `/etc/apt/sources.list.d/winehq.list` and add the following content:
 
 ```
-/etc/apt/sources.list.d/winehq.list
-```
-
-Add the following line for Debian Bullseye:
-
-```
-deb https://dl.winehq.org/wine-builds/debian/ bullseye main
+deb [signed-by=/usr/share/keyrings/winehq.gpg] https://dl.winehq.org/wine-builds/debian/ bullseye main
 ```
 
 Make sure that you have the non-free repository enabled It's needed for SteamCMD.
 
-Check the following file for this line of code (example for Bullseye): 
+Check the following file for this line of code (example for Bullseye):
 
 ```
 cat /etc/apt/sources.list
@@ -44,7 +37,7 @@ deb https://deb.debian.org/debian bullseye non-free
 
 If it's there and uncommented you're good to go.
 
-Update the packages: 
+Update the packages:
 
 ```
 sudo apt update
