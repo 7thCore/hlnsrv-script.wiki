@@ -47,7 +47,7 @@ wget --quiet -O - https://raw.githubusercontent.com/7thCore/pkg-repo/pkg-debian/
 Now create a new file at `/etc/apt/sources.list.d/seventhcore-scripts-repo.list` and add the following content:
 
 ```
-deb [signed-by=/usr/share/keyrings/seventhcore-scripts-repo.gpg] https://raw.githubusercontent.com/7thCore/pkg-repo/pkg-debian stable main
+deb [arch=amd64 signed-by=/usr/share/keyrings/seventhcore-scripts-repo.gpg] https://raw.githubusercontent.com/7thCore/pkg-repo/pkg-debian stable main
 ```
 
 You can now install the script by running `apt update` and after that `apt install hlnsrv-script`

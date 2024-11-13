@@ -1,3 +1,9 @@
+# Update 2024-11-13
+
+- Updated dependancies
+
+-------------------------
+
 # Update 2022-11-14
 
 - Wiki update
