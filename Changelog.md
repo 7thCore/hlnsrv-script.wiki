@@ -5,6 +5,13 @@
 
 -------------------------
 
+# Update 2025-10-08
+
+- Removed log files
+- fixed systemd service routine
+
+-------------------------
+
 # Update 2024-11-13
 
 - Updated dependancies
